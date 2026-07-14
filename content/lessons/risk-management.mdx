@@ -1,0 +1,96 @@
+---
+title: "Risk Management"
+description: "The 1–2% rule, risk-to-reward, position sizing maths, and the psychology that makes traders break their own rules."
+tier: advanced
+order: 9
+prerequisites: ["bid-ask-spread", "order-types"]
+---
+
+Everything before this lesson taught you how markets work. This lesson decides whether you survive them. That's not rhetoric: the difference between traders who last years and traders who last months is rarely their analysis — it's that survivors made risk a system, and casualties made it a mood. This is the most important lesson in the curriculum.
+
+## Why risk comes before strategy
+
+Trading returns arrive as a random-looking sequence of wins and losses. Even a genuinely good strategy — say one that wins 55% of the time — will regularly produce five, six, seven losses in a row. That's not failure; that's arithmetic. Run a 55% coin long enough and streaks are guaranteed.
+
+Risk management has one job: **make every possible losing streak survivable.** If it is, a good strategy eventually pays. If it isn't, the streak that was always coming removes you from the game before the strategy can work. This is why risk sizing precedes strategy in importance — a mediocre strategy with excellent risk control outlives a good strategy with poor risk control, every time.
+
+The maths of drawdown makes the point brutally. Losses and gains are not symmetric:
+
+| You lose | You need to gain back |
+| --- | --- |
+| 10% | 11% |
+| 25% | 33% |
+| 50% | 100% |
+| 75% | 300% |
+
+A halved account needs to *double* just to return to zero progress. Deep drawdowns aren't just painful — they're mathematically vicious. The entire discipline below exists to keep you out of the right-hand column.
+
+## The 1–2% rule
+
+The foundation: **risk no more than 1–2% of your account equity on any single trade.** "Risk" means the amount you lose if your stop loss is hit — not your position size, not your margin.
+
+At 1% risk per trade, seven straight losses — which *will* happen — costs about 7% of your account. Uncomfortable, fully recoverable. At 10% risk per trade, the same streak costs roughly half your account, and you now need a 100% return to recover. Same strategy, same market, same streak: one trader is bruised, the other is broken.
+
+Beginners should start at 1% (or 0.5% in the first live months). The 2% end of the range is for established processes with real track records — not for confident moods.
+
+## Risk-to-reward: the other half of the equation
+
+Your win rate means nothing by itself. What matters is how it combines with your **risk-to-reward ratio (RRR)** — the size of your average win relative to your average loss. If you risk 20 pips to make 40, you're trading at 1:2.
+
+The relationship is fixed by arithmetic. The break-even win rate for any RRR is risk ÷ (risk + reward):
+
+| Risk : reward | Win rate needed to break even |
+| --- | --- |
+| 1 : 0.5 | 67% |
+| 1 : 1 | 50% |
+| 1 : 2 | 33.4% |
+| 1 : 3 | 25% |
+
+Read that table twice — it contains a career's worth of comfort. **At 1:2 you can lose two trades out of three and still not lose money.** Sustainable trading rarely comes from being right more often; it comes from structuring trades so that being right doesn't need to happen often. It also explains a classic beginner disaster in reverse: the trader with a 90% win rate who is somehow losing money, because each win is 5 pips and each loss is 80.
+
+Try it yourself — enter any entry, stop, and target:
+
+<RiskRewardVisualiser />
+
+## Position sizing: the calculation that ties it together
+
+Position sizing answers the only question left: *given my stop distance and my 1% risk, how big should this trade be?* The formula:
+
+**Position size = (account × risk %) ÷ (stop distance in pips × value per pip per lot)**
+
+Worked example: a $2,000 account, risking 1% ($20), buying EUR/USD with a 25-pip stop. One standard lot of EUR/USD is worth about $10 per pip, so:
+
+$20 ÷ (25 pips × $10) = **0.08 lots**
+
+The same trader taking a gold trade with a $8 stop distance (where a 1-lot contract is typically $1 per 0.01 move, i.e. $100 per $1): $20 ÷ ($8 × $100) = **0.025 lots** — smaller position, because the stop is "wider" in dollar terms. That's the system working: **the stop distance is set by the chart, the risk is set by the rule, and the position size is whatever number makes those two compatible.** Size is always the output of the calculation, never the input. Most platforms and free web calculators will do the arithmetic; your job is to never skip it.
+
+<Callout type="warning">
+Notice what leverage does in this framework: nothing. Leverage determines the maximum size your broker lets you take — it never determines the size you should take. A 1:500 account with proper sizing risks exactly as much as a 1:30 account. Traders who size from "what leverage allows" instead of "what 1% allows" are the majority of the loss statistics.
+</Callout>
+
+## The psychology: why people break the rules
+
+Every rule above is simple. None of it is easy, because your brain is running software that predates markets:
+
+- **Loss aversion.** Losses hurt roughly twice as much as equivalent gains feel good, so traders hold losers (to avoid the pain of realising them) and snatch winners early. The result is the inverted maths from the RRR table — small wins, large losses.
+- **Revenge trading.** After a loss, the urge to "get it back" immediately, usually at double size. This is how one planned 1% loss becomes an unplanned 10% hole. 
+- **Overconfidence after streaks.** Five wins in a row and risk quietly creeps from 1% to 3% — right before the losing streak that was always coming.
+- **The near-miss trap.** A trade that almost hit the target before reversing into the stop *feels* like it deserved to win, inviting rule-bending "next time".
+
+You don't defeat these with willpower; you defeat them with **procedure**, decided in advance while calm:
+
+1. Risk is fixed per trade (1%), calculated before entry, every time.
+2. Stop goes in with the order, at the level where the idea is invalid — never widened afterwards.
+3. A **daily loss limit** (for example, 3%): hit it and the platform closes for the day. No exceptions, no "one more".
+4. Every trade journaled — including the rule breaks. What gets recorded gets managed.
+5. After any losing streak of five or more, size drops by half until a new equity high.
+
+The professional insight buried in all this: risk management isn't just account protection, it's *emotion* protection. A trader risking 1% can watch a stop-out with a shrug and evaluate the next setup clearly. A trader risking 15% is incapable of clear thought while the position is open. Small risk doesn't just save your capital — it preserves the judgement your next decision depends on.
+
+<KeyTakeaways>
+- Risk management makes inevitable losing streaks survivable — it outranks strategy, because unsurvivable streaks end careers regardless of edge.
+- Risk 1–2% of equity per trade, defined as the loss if your stop is hit. Drawdown maths punishes anything larger viciously.
+- Risk-to-reward beats win rate: at 1:2 you break even winning just 34% of trades. Structure trades so being wrong often is affordable.
+- Position size is calculated — account risk divided by stop distance times pip value — never guessed, and never derived from available leverage.
+- Rules fail under emotion unless they're procedures: fixed risk, stops in with the order, a hard daily loss limit, and a journal that records everything.
+</KeyTakeaways>

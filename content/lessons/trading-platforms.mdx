@@ -1,0 +1,92 @@
+---
+title: "Trading Platforms: TradingView, MT4, MT5 and cTrader"
+description: "What a trading platform actually does, how the four big retail platforms compare, and a sensible setup for a new trader."
+tier: beginner
+order: 3
+prerequisites: ["introduction-to-trading", "getting-started-roadmap"]
+---
+
+A trading platform is the software that connects you to the market: it draws the charts, takes your orders, and reports your positions. New traders often agonise over this choice as if it decides their success. It doesn't — but a bad fit adds friction, and knowing the landscape saves you from re-learning tools mid-journey.
+
+Four platforms dominate retail forex, gold, and index trading: **TradingView**, **MetaTrader 4 (MT4)**, **MetaTrader 5 (MT5)**, and **cTrader**. Here's what each actually is, and how to choose.
+
+## What a platform does (and doesn't do)
+
+Every platform provides the same core functions: live price charts, drawing and analysis tools, order entry, and account management. What a platform does **not** do is supply the prices themselves or hold your money — that's your **broker's** job. The platform is the cockpit; the broker is the airline. You will choose them somewhat independently: most brokers support MT4/MT5, many support cTrader, and a growing number connect directly to TradingView.
+
+## TradingView
+
+TradingView began as a charting website and became the default way a generation of traders looks at markets. It runs in the browser and on excellent mobile apps, no installation needed.
+
+**Strengths.** The best charts in retail trading, full stop: smooth, fast, and beautiful across thousands of instruments. Drawing tools and alerts are first-class. Its social layer (published ideas, public scripts) and Pine Script language for custom indicators are unmatched. A free tier covers most beginner needs, and you can trade directly from the chart with supported brokers.
+
+**Weaknesses.** Advanced features sit behind paid subscriptions (more indicators per chart, more alerts, second-based intervals). Execution depends on your broker's TradingView integration, which not all brokers offer.
+
+**Best for:** analysis and learning. Even traders who execute elsewhere usually do their chart work on TradingView.
+
+## MetaTrader 4 (MT4)
+
+Released in 2005, MT4 is the old workhorse of retail forex. It looks dated because it is — and it remains everywhere, because an enormous ecosystem of brokers, indicators, and automated strategies ("Expert Advisors") was built on it.
+
+**Strengths.** Supported by virtually every forex broker on earth. Lightweight — runs on ancient laptops and patchy connections, which matters in parts of the world where infrastructure is unreliable. The EA ecosystem is the largest in existence, and there are decades of free indicators.
+
+**Weaknesses.** Nine timeframes only, dated charting, weak built-in instrument coverage beyond forex and metals, and no true depth-of-market. Development is frozen; MetaQuotes' effort goes into MT5.
+
+**Best for:** traders whose broker is MT4-first, or anyone running legacy EAs.
+
+## MetaTrader 5 (MT5)
+
+MT5 is MT4's successor — not an upgrade but a rewrite, which is why the two coexisted for so long (MT4 EAs don't run on MT5).
+
+**Strengths.** Twenty-one timeframes, more order types, an economic calendar built in, depth-of-market, faster backtesting, and proper support for stocks and indices alongside forex. Brokers have steadily migrated to it, and today most new accounts are MT5.
+
+**Weaknesses.** Charting still trails TradingView by a wide margin. The interface remains utilitarian. The EA library, while now large, is separate from MT4's.
+
+**Best for:** the default execution platform for a new trader in the current market — nearly every broker supports it, and it does everything a beginner needs.
+
+## cTrader
+
+cTrader is the modern challenger, built around transparency and clean design, and typically offered by ECN-style brokers.
+
+**Strengths.** The nicest native interface of the execution platforms — closer to TradingView in feel. Level II depth-of-market as standard, transparent execution reporting, and thoughtful touches like adjustable position sizing directly in the order ticket. Automation in C# (cBots) is more pleasant for programmers than MetaTrader's MQL.
+
+**Weaknesses.** Far fewer supporting brokers than MetaTrader, and a smaller community — fewer tutorials, indicators, and third-party tools when you get stuck.
+
+**Best for:** traders who value execution transparency and modern UX, and whose chosen broker offers it.
+
+## Side by side
+
+| | TradingView | MT4 | MT5 | cTrader |
+| --- | --- | --- | --- | --- |
+| Primary role | Charting and analysis | Execution | Execution | Execution |
+| Charting quality | Excellent | Dated | Adequate | Good |
+| Timeframes | Any (paid tiers unlock more) | 9 | 21 | 26+ |
+| Broker support | Growing | Universal | Near-universal | Limited |
+| Automation | Pine Script | MQL4 EAs | MQL5 EAs | C# cBots |
+| Mobile app | Excellent | Basic | Basic | Good |
+| Cost | Free tier + subscriptions | Free via broker | Free via broker | Free via broker |
+
+## A sensible setup for a new trader
+
+You don't need to pick one platform forever; you need a working combination now. The most common and least regrettable setup is:
+
+1. **TradingView (free tier)** for all your chart analysis, marking levels, and alerts.
+2. **MT5 demo account** from any reputable broker for practising order entry and managing positions — because it's what you're most likely to use live, and platform muscle memory transfers.
+
+Spend your first demo week just learning the mechanics: place a market order, attach a stop loss and take profit, modify them, close half a position, read your account equity. Mechanical fluency before strategy — a mis-clicked order ticket has ended more accounts than any bad analysis.
+
+<Callout type="tip">
+Whatever platform you choose, learn its position-size fields cold. The difference between 0.10 lots and 1.0 lots is one keystroke and ten times the risk. Every experienced trader has a fat-finger story; make sure yours happens on demo.
+</Callout>
+
+<Callout type="warning">
+Download platforms only from your broker's website or the official MetaQuotes, cTrader, or TradingView sites and app stores. Modified "cracked" platform builds circulating in forums and Telegram groups are a common malware vector aimed specifically at traders.
+</Callout>
+
+<KeyTakeaways>
+- The platform draws charts and sends orders; the broker supplies prices and holds funds. They are separate choices.
+- TradingView has the best analysis tools; MT5 is the near-universal execution standard; MT4 survives on its ecosystem; cTrader wins on transparency where available.
+- The pragmatic beginner setup is TradingView for analysis plus an MT5 demo for execution practice.
+- Learn order mechanics — entries, stops, position size fields — until they're automatic before you think about strategy.
+- Only install platforms from official sources.
+</KeyTakeaways>

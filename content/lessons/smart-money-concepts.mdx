@@ -1,0 +1,87 @@
+---
+title: "Smart Money Concepts"
+description: "Liquidity, order blocks, fair value gaps and break of structure — the institutional-order-flow framework, explained without the mysticism."
+tier: advanced
+order: 12
+prerequisites: ["technical-analysis", "risk-management"]
+---
+
+Smart Money Concepts (SMC) is a framework for reading charts through one organising question: *where would large institutions need to do business, and what traces does that leave on price?* It has become enormously popular with retail traders — and enormously mystified by people selling courses. This lesson gives you the four core concepts in plain English, the logic behind them, and an honest assessment of what SMC can and cannot do for you.
+
+One framing before we start: SMC is not a rejection of the technical analysis you just learned. Structure breaks are trend analysis; order blocks are supply and demand zones; liquidity pools sit at the support and resistance everyone can see. SMC's contribution is a coherent story about *why* those things work — institutional execution mechanics — and a more precise vocabulary for them.
+
+## The premise: size has a problem
+
+A retail trader can buy 0.1 lots instantly at the market price. An institution that needs to buy the equivalent of thousands of lots cannot — an order that size, sent at once, would drive the price up against itself before a fraction was filled. Large players therefore need **counterparties in bulk**: places where lots of the opposite side is available. 
+
+Where does opposite-side volume reliably cluster? Around **stop losses and pending orders** — because a stop loss is just a resting order waiting to be triggered. Above every obvious swing high sits a pool of buy orders (shorts' stops plus breakout entries); below every obvious low, a pool of sells. SMC calls these clusters **liquidity**, and its central claim follows: price is often *drawn toward* liquidity pools, because that's where size can be transacted.
+
+## Concept 1: Liquidity and the sweep
+
+Watch charts with this lens and you'll recognise a pattern you've probably already been burned by: price spikes just beyond an obvious high or low — triggering the stops resting there — then reverses sharply. SMC calls this a **liquidity sweep** (also a stop hunt, or raid).
+
+The classic sequence: a clean, equal-highs level that "everyone" can see → a fast push through it → immediate rejection and reversal. What happened, in order-flow terms: breakout buyers and shorts' stops all bought at the top, providing exactly the volume a large seller needed to fill.
+
+Practical implications, even if you never trade "pure SMC":
+
+- **Obvious levels are bait as often as barriers.** Expect the first move through a heavily watched high/low to be suspect until proven.
+- **Don't park stops at the obvious pixel.** Just beyond a clean, equal high/low is precisely where the pool sits. Give stops room beyond the *zone*, not the exact tick (and size accordingly — risk management still governs).
+- **Sweep-then-reverse is information.** A failed breakout with immediate rejection is one of the stronger reversal fingerprints on any chart.
+
+## Concept 2: Market structure — BOS and CHoCH
+
+SMC formalises trend analysis into two labelled events:
+
+- **Break of Structure (BOS):** price closes beyond the previous swing point *in the direction of the trend* — a higher high in an uptrend. Translation: the trend just re-confirmed itself.
+- **Change of Character (CHoCH):** the first break *against* the trend — an uptrend making its first lower low. Translation: the staircase pattern broke; the trend is now in question.
+
+That's it — the same higher-highs/lower-lows logic from the technical analysis lesson, with sharper definitions. The value of the sharper definitions is procedural: "uptrend until CHoCH" is a rule you can follow mechanically, where "the trend looks tired" is a mood. SMC traders typically maintain a structure read on a higher timeframe (bias) and a lower one (entries) — the top-down routine you already know.
+
+## Concept 3: Order blocks
+
+An **order block** is the last opposite-direction candle (or small cluster) immediately before a strong, structure-breaking move — for example, the final red candle before an aggressive rally.
+
+The order-flow story: a move that powerful implies an institution was filling a large position in that zone; since size gets filled in pieces, some interest may remain unfilled there. When price returns to the zone ("mitigation"), that leftover interest — plus everyone who watched the first rally — can produce a reaction.
+
+Whatever you think of the story, the practice is close to classical supply-and-demand zone trading, and the quality filters are the same:
+
+- The move *away* from the block should be fast and impulsive, ideally breaking structure — that's the evidence of real interest.
+- **Fresh** blocks (not yet revisited) are considered strongest; each retest spends whatever interest remains.
+- Higher-timeframe blocks (H4, D1) carry more weight than M5 ones — the noise laws from the timeframes lesson never stop applying.
+- The zone gives you a defined invalidation: a close through the block's far side kills the idea. Defined invalidation means a defined stop, which means position sizing works as normal.
+
+## Concept 4: Fair value gaps
+
+A **fair value gap (FVG)** is a three-candle footprint of one-sided speed: the middle candle moves so fast that the first candle's wick and the third candle's wick don't overlap, leaving a gap of prices where almost no two-way trade occurred.
+
+The claim: markets have a tendency to revisit these "inefficient" zones — to *fill the gap* — before continuing, because unfilled interest and resting orders remain there. In practice, FVGs give SMC traders two things: a **target** (price often trades back into nearby gaps) and an **entry zone** (a pullback into an FVG that formed during an impulsive, structure-breaking move, in the direction of the bias).
+
+Honest caveat: on lower timeframes, FVGs are everywhere — dozens per session — and most fill trivially or never matter. Like every tool in this lesson, they mean something only in context: an FVG inside a fresh order block after a liquidity sweep and BOS is a confluence; a random M1 gap is a coincidence.
+
+## The composite SMC playbook
+
+Assembled, the standard SMC sequence reads like this:
+
+1. **Higher-timeframe bias** from market structure (BOS trail intact = trend alive).
+2. **Wait for a liquidity event** — a sweep of an obvious high/low against the bias.
+3. **Watch for CHoCH/BOS on the lower timeframe** confirming the reversal after the sweep.
+4. **Enter on the pullback** into the order block or FVG left by the confirming move.
+5. **Stop** beyond the sweep's extreme; **targets** at opposing liquidity (the next obvious pool) — often a naturally high risk-to-reward geometry.
+
+Notice that steps 1–5 are a *complete* trade plan: bias, location, trigger, invalidation, target. That completeness — not any secret knowledge — is SMC's genuine gift to a disciplined trader.
+
+<Callout type="warning">
+What SMC is not: proof that "they" are hunting your personal stop, a guarantee hiding behind new vocabulary, or a substitute for risk management. Backtests of SMC entries lose money at poor risk-to-reward exactly like everything else. The framework organises probabilities; the 1% rule is still what keeps you alive while they play out.
+</Callout>
+
+<Callout type="tip">
+Before trading any SMC idea live, spend two weeks marking sweeps, structure breaks, order blocks and FVGs on your pair's H4/H1 charts — no trades, just annotation and review. The concepts are pattern-recognition skills; the only way to own them is reps on real charts.
+</Callout>
+
+<KeyTakeaways>
+- SMC reads charts through institutional execution: size needs liquidity, and liquidity clusters at the stops beyond obvious highs and lows.
+- Liquidity sweeps — a spike through an obvious level followed by sharp reversal — are both a warning about stop placement and a genuine reversal fingerprint.
+- BOS confirms a trend; CHoCH is the first structural crack. They're precise, mechanical versions of higher-highs/lower-lows analysis.
+- Order blocks and fair value gaps mark zones of institutional interest and one-sided speed; both matter only with context — impulsive origin moves, fresh zones, higher timeframes, confluence.
+- SMC supplies a complete trade plan (bias → sweep → confirmation → entry zone → liquidity target) but changes nothing about risk: 1% sizing and hard invalidation still rule.
+</KeyTakeaways>
