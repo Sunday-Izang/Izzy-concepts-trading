@@ -3,7 +3,7 @@ export const site = {
   tagline: "Trading education without the hype",
   description:
     "A structured, plain-English trading academy for retail traders. Forex, gold and indices — from first principles to advanced concepts, in the right order.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://izzyconcepts.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://izzyconceptstrading.com",
   twitter: "@izzyconcepts",
 };
 
